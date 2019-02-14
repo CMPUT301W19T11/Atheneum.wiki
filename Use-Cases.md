@@ -12,12 +12,51 @@ Document the user stories provided using the use case table format described in 
 | Postcondition | New book is in owner's list of owned books<br> New book is available |
 | Basic Flow | 1. System prompt for book title, author, ISBN, and description <br> 2. Owner adds book title, author, ISBN, and description <br> 3. Owner confirms details |
 
-| Use Case Name | |
+| Use Case Name | GetBookDescription |
 | --- | --- |
-| Covered User Stories |  |
-| Participating Actors |  |
-| Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
-| Basic Flow |  |
+| Covers User Stories | US 01.02.01 |
+| Participating Actors | Owner |
+| Goal | Get book description by scanning it off the book |
+| Trigger | Owner scans book |
+| Precondition | Book has an ISBN |
+| Postcondition | Owner knows book description |
+| Basic Flow | 1. System gets book ISBN<br> 2. System displays book description<br>  |
+| Exceptions |  |
+| Notes |  |
+
+
+| Use Case Name | GiveBookStatus |
+| --- | --- |
+| Covers User Stories | US 01.03.01 |
+| Participating Actors | Owner, Borrower |
+| Goal | Give each book a status of one of the following: available, requested, accepted, or borrowed |
+| Trigger | Actor chooses to view the book |
+| Precondition | Book has title, author, and description |
+| Postcondition | Book has one of four statuses |
+| Basic Flow | 1. System gets book from database<br> 2. System returns book and displays book status<br>  |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | GiveBookStatus |
+| --- | --- |
+| Covers User Stories | US 01.03.01 |
+| Participating Actors | Owner, Borrower |
+| Goal | Give each book a status of one of the following: available, requested, accepted, or borrowed |
+| Trigger | Actor chooses to view the book |
+| Precondition | Book has title, author, and description |
+| Postcondition | Book has one of four statuses |
+| Basic Flow | 1. System gets book from database<br> 2. System returns book and displays book status<br>  |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | ViewAllOwnerBooks |
+| --- | --- |
+| Covers User Stories | US 01.04.01 |
+| Participating Actors | Owner |
+| Goal | View all owner books along with descriptions, statuses, and current borrowers |
+| Trigger | Owner chooses to view his books |
+| Precondition | Owner has books<br> Owner books have descriptions, statuses, and borrowers currently |
+| Postcondition | Owner's books display descriptions, status, and borrowers |
+| Basic Flow | 1. System retrieves book information for owner<br> 2. System display owner's books in list |
+| Exceptions |  |
+| Notes |  |
