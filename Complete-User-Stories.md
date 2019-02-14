@@ -81,7 +81,7 @@ _US 07.02.01_
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so that I can easily update the app data to allow borrowers to borrow it again. 
  
 ### Photographs  
-**US 08.01.01 **  
+US 08.01.01      
 As an owner, I want to optionally attach a photograph to a book of mine so that borrowers can see what the book looks like. 
  
 _US 08.02.01_   
