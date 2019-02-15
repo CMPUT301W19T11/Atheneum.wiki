@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301W19T11/Atheneum/blob/master/MockUp.png)
