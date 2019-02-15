@@ -8,6 +8,10 @@ A distinct screen within the app, with its own self contained processes and user
 ### Auto-fill
 Having information(text, numeric, or other) automatically inserted into an editable field based on external data
 
+### Atheneum
+This app<br>
+App providing a system to borrow and lend books from and to other users
+
 ### Barcode 
 A graphical representation of an alphanumeric sequence
 
@@ -43,8 +47,11 @@ The process in which an owner officially receives a borrowed book from the borro
 ### Review
 A text based expression of how a person feels about a subject(here, a book)
 
+### User
+Someone interacting with the app<br>
+A user must be logged in to access app's functionality<br>
+A user can both both a borrower or owner, but take on different roles based on what actions they are trying to take
 
-   
 ***
 
 ## Sources
