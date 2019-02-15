@@ -276,3 +276,100 @@ Document the user stories provided using the use case table format described in 
 | Basic Flow | 1. System processes book ISBN<br> 2. System gets book info based on ISBN<br> 3. System changes book status |
 | Exceptions |  |
 | Notes |  |
+
+| Use Case Name | BorrowerViewBorrowedBooks |
+| --- | --- |
+| Covers User Stories | US 06.03.01 |
+| Participating Actors | Borrower |
+| Goal | Borrower view list of borrowed books with details |
+| Trigger | Borrower views borrowed books |
+| Precondition | Borrower has borrowed books |
+| Postcondition | System displays list of borrowed books with description and owner username |
+| Basic Flow | 1. System retrieves borrowed books of user<br> 2. System gets book info including description and owner username<br> 3. System returns filtered list of book info |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | ReturnBookByIsbn |
+| --- | --- |
+| Covers User Stories | US 07.01.01 |
+| Participating Actors | Borrower |
+| Goal | Borrower returns book by scanning ISBN |
+| Trigger | Borrower scans ISBN |
+| Precondition | Book is borrowed by borrower |
+| Postcondition | Books becomes available |
+| Basic Flow | 1. System processes ISBN<br> 2. System gets book info including status<br> 3. System changes book status and borrower borrowed books |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | OwnerGetsBookBackByIsbn |
+| --- | --- |
+| Covers User Stories | US 07.02.01 |
+| Participating Actors | Owner |
+| Goal | Owner gets borrowed book back by scanning ISBN to confirm return of book |
+| Trigger | Owner scans ISBN |
+| Precondition | Book ISBN was scanned by borrower |
+| Postcondition | Book becomes available |
+| Basic Flow | 1. System processes ISBN<br> 2. System gets book info including status<br> 3. System changes book status and borrower borrowed books |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | AttachPhotoToBook |
+| --- | --- |
+| Covers User Stories | US 08.01.01 |
+| Participating Actors | Owner |
+| Goal | Owner attach photo to an owned book |
+| Trigger | Owner chooses to attach photo |
+| Precondition | Owner owns book<br> Owner has photo |
+| Postcondition | Book has photo |
+| Basic Flow | 1. Owner chooses photo<br> 2. Owner confirms photo<br> 3. System updates book photo |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | DeleteBookPhoto |
+| --- | --- |
+| Covers User Stories | US 08.02.01 |
+| Participating Actors | Owner |
+| Goal | Owner deletes photo for book |
+| Trigger | Owner selects photo |
+| Precondition | Book has photo<br> Owner owns book |
+| Postcondition | Book no longer has photo |
+| Basic Flow | 1. Owner chooses to delete photo<br> 2. System removes photo |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | ViewBookPhoto |
+| --- | --- |
+| Covers User Stories | US 08.03.01 |
+| Participating Actors | Borrower, Owner |
+| Goal | User view attached photo for book |
+| Trigger | User selects book photo |
+| Precondition | Book has photo |
+| Postcondition | System displays book photo |
+| Basic Flow | 1. System retrieves book photo<br> 2. System displays photo |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | GeoLocationToLendBook |
+| --- | --- |
+| Covers User Stories | US 09.01.01 |
+| Participating Actors | Owner |
+| Goal | Specify location on map where owner lends book |
+| Trigger | Owner accepts book request |
+| Precondition | Owner owns book<br> Book has request |
+| Postcondition | Book exchange has location |
+| Basic Flow | 1. System prompt location for exchange<br> 2. Owner chooses geo location<br> 3. System updates book info and displays location |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | GeoLocationToBorrowBook |
+| --- | --- |
+| Covers User Stories | US 09.02.01 |
+| Participating Actors | Borrower |
+| Goal | View location on map where borrower goes to get book |
+| Trigger | Borrower views book exchange location |
+| Precondition | Owner chose book exchange location |
+| Postcondition | System displays geo location on map |
+| Basic Flow | 1. System retrieves book info and location<br> 2. System displays geo location for exchange on map |
+| Exceptions |  |
+| Notes |  |
+
