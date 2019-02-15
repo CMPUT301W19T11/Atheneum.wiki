@@ -72,3 +72,16 @@ Document the user stories provided using the use case table format described in 
 | Basic Flow | 1. System retrieves book information for owner<br> 2. System filters books by status<br> 3. System display owner's books in list |
 | Exceptions |  |
 | Notes |  |
+
+| Use Case Name | ViewAndEditBookDescription |
+| --- | --- |
+| Covers User Stories | US 01.06.01 |
+| Participating Actors | Owner |
+| Goal | Allow owner to view and edit owned book descriptions |
+| Trigger | Owner views own book description |
+| Precondition | Owner has book<br> Owner is viewing list of owned books |
+| Postcondition | Book has new description<br> Other fields (title, author) of book remain the same |
+| Basic Flow | 1. System displays book description<br> 2. Owner chooses to edit book description<br> 3. Owner changes description<br> 4. Owner confirms change<br> 5. System updates book description |
+| Exceptions |  |
+| Notes |  |
+
