@@ -4,6 +4,13 @@ A distinct screen within the app, with its own self contained processes and user
 ### API
 "Application Programming Interface"
 <br>A method of communicating with and accessing external services and sites on the Internet
+
+### Auto-fill
+Having information(text, numeric, or other) automatically inserted into an editable field based on external data
+
+### Barcode 
+A graphical representation of an alphanumeric sequence
+
 ### Book
 A written work consisting of paper pages with words on them  
 
@@ -23,11 +30,18 @@ A unique identifier for a book
 ### Owner 
 Person to whom a book belongs  
 
+### Rating
+A score given to something<br>
+For this app, higher numbers correspond to "better"
+
 ### Request
 The process in which a borrower formally asks an owner to borrow a specific book
 
 ### Return
 The process in which an owner officially receives a borrowed book from the borrower
+
+### Review
+A text based expression of how a person feels about a subject(here, a book)
 
 
    
