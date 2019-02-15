@@ -34,6 +34,9 @@ A unique identifier for a book
 ### Owner 
 Person to whom a book belongs  
 
+### Prompt
+Text displayed to the user to provide additional information, provide directions and instructions, and/or ask for confirmation
+
 ### Rating
 A score given to something<br>
 For this app, higher numbers correspond to "better"
