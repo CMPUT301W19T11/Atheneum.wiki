@@ -229,3 +229,50 @@ Document the user stories provided using the use case table format described in 
 | Exceptions |  |
 | Notes |  |
 
+| Use Case Name | NotifyBorrowerOfAcceptedRequest |
+| --- | --- |
+| Covers User Stories | US 05.03.01 |
+| Participating Actors | Borrower |
+| Goal | To notify borrower of accepted book request |
+| Trigger | Book request accepted |
+| Precondition | Borrower made book request |
+| Postcondition | Borrower gets book and status is accepted |
+| Basic Flow | 1. System processes request acceptance by owner<br> 2. Book status changes to accepted<br> 3. Borrower notified of acceptance |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | ShowBorrowerAcceptedBooks |
+| --- | --- |
+| Covers User Stories | US 05.04.01 |
+| Participating Actors | Borrower |
+| Goal | Show borrower list of accepted books with description and owner |
+| Trigger | Borrower views accepted books |
+| Precondition | Borrower has accepted books |
+| Postcondition | System displays list of accepted books with description and owner |
+| Basic Flow | 1. System gets book info<br> 2. System returns books of borrower that are accepted |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | LendBookByScanningIsbn |
+| --- | --- |
+| Covers User Stories | US 06.01.01 |
+| Participating Actors | Owner |
+| Goal | Owner lend book by scanning ISBN |
+| Trigger | Owner scans ISBN |
+| Precondition | Book belongs to owner<br> Owner accepted book request |
+| Postcondition | Book becomes borrowed by borrower |
+| Basic Flow | 1. System processes book ISBN<br> 2. System gets book info based on ISBN<br> 3. System changes book status |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | BorrowerConfirmAcceptedBookByIsbn |
+| --- | --- |
+| Covers User Stories | US 06.02.01 |
+| Participating Actors | Borrower |
+| Goal | Borrower confirm accepted book by scanning ISBN code to confirm acceptance and borrowed status |
+| Trigger | Borrower scans book ISBN |
+| Precondition | Book belongs to owner<br> Owner accepted book request<br> Owner scanned ISBN |
+| Postcondition | Book becomes borrowed by borrower |
+| Basic Flow | 1. System processes book ISBN<br> 2. System gets book info based on ISBN<br> 3. System changes book status |
+| Exceptions |  |
+| Notes |  |
