@@ -5,7 +5,7 @@ A distinct screen within the app, with its own self contained processes and user
 "Application Programming Interface"
 <br>A method of communicating with and accessing external services and sites on the Internet
 ### Book
-A written work consisting of pages with words on them  
+A written work consisting of paper pages with words on them  
 
 ### Borrower
 Person who temporarily uses a book that belongs to an owner  
