@@ -373,3 +373,50 @@ Document the user stories provided using the use case table format described in 
 | Exceptions |  |
 | Notes |  |
 
+| Use Case Name | SeeUserRating |
+| --- | --- |
+| Covers User Stories | US 10.01.01 |
+| Participating Actors | Borrower or Owner |
+| Goal | View the owner and borrower ratings for another user |
+| Trigger | User searches for another user |
+| Precondition | User knows what their search term is<br> User knows which other user they want to view |
+| Postcondition | User sees the selected (other) user's owner and borrower ratings |
+| Basic Flow | 1. User searches for another user<br> 2. System displays list of users based on the search term<br> 3. User selects another profile to view<br> 4. System displays selected user's profile<br> 5. System displays selected user's owner and borrower ratings in the profile |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | RateBorrowerAfterReturn |
+| --- | --- |
+| Covers User Stories | US 10.02.01 |
+| Participating Actors | Owner |
+| Goal | Give the borrower a rating after they have returned the book |
+| Trigger | Owner receives the borrowed book as a return |
+| Precondition | Borrower has returned the book<br> Owner has received the book<br> Owner knows what rating they would like to give the borrower |
+| Postcondition | Owner has given the borrower a rating based on the returned book's condition and the experience with the borrower |
+| Basic Flow | 1. Owner receives returned book and scans it into the system<br> 2. System updates to reflect that the book has been returned<br> 3. System prompts owner to leave a rating for the borrower<br> 4. Owner selects their rating for the borrower<br> 5. System receives the rating<br> 6. System updates the borrower's rating to account for the newly added rating, if needed |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | RateOwnerAfterReturn |
+| --- | --- |
+| Covers User Stories | US 10.03.01 |
+| Participating Actors | Borrower |
+| Goal | Give the owner a rating after the borrower has returned the book |
+| Trigger | Borrower returns the borrowed book to the owner |
+| Precondition | Borrower has returned the book<br> Owner has received the book<br> Borrower knows what rating they would like to give the owner |
+| Postcondition | Borrower has given the owner a rating based on the borrowed book's condition and the experience with the owner |
+| Basic Flow | 1. Borrower scans the book into the system to mark their return<br> 2. System updates to reflect that the book has been returned<br> 3. System prompts borrower to leave a rating for the owner<br> 4. Borrower selects their rating for the owner<br> 5. System receives the rating<br> 6. System updates the owner's rating to account for the newly added rating, if needed |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | ViewGoodreadsBookRating |
+| --- | --- |
+| Covers User Stories | US 10.04.01 |
+| Participating Actors | Borrower |
+| Goal | View Goodreads ratings and reviews of a book |
+| Trigger | Borrower opens the details page of a book |
+| Precondition | Borrower knows what book they want to view ratings of<br> Selected book's ISBN is valid and exists on Goodreads<br> Ratings for the selected book exist on Goodreads |
+| Postcondition | Borrower sees Goodreads ratings and reviews of the selected book |
+| Basic Flow | 1. Borrower searches for a book<br> 2. System displays books matching search criteria<br> 3. Borrower selects a book to view details<br> 4. System accesses Goodreads API to retrieve rating and review data for the selected book<br> 5. System displays details for the book, including ratings and reviews from Goodreads |
+| Exceptions |  |
+| Notes |  |
