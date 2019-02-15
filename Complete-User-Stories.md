@@ -112,3 +112,6 @@ As a borrower, when I am viewing the details of a book, I would like to see the 
 
 _US 10.05.01_
 As a borrower, when I am viewing the details of a book, I would also like to see some reviews from Goodreads users so that I can judge the overall feelings users have towards book (ex. whether it is too long or has a bad plot).
+
+_US 10.06.01_
+As an owner, when I add a new book and scan the book's barcode, I want to auto-fill the description, title, and author in addition to the ISBN.
