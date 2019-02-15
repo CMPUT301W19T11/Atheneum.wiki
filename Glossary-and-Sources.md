@@ -2,7 +2,7 @@
 ### Activity
 A distinct screen within the app, with its own self contained processes and user interaction
 ### API
-"Application Programming Interface"
+"Application Programming Interface"  
 A method of communicating with and accessing external services and sites on the Internet
 ### Book
 A written work consisting of pages with words on them  
