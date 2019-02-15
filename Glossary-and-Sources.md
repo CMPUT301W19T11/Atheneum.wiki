@@ -64,3 +64,4 @@ For this app, this includes ratings for users and rating and reviews of books fr
 ## Sources
 https://figma.com  
 http://apiglossary.com/  
+https://www.figma.com/file/IICsr1PuZPjxYHFHq1kU3f/Android-GUI-by-Great-Simple-Studio-(Copy)?node-id=0%3A1      
