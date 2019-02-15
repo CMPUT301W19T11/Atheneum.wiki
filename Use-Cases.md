@@ -411,7 +411,7 @@ Document the user stories provided using the use case table format described in 
 
 | Use Case Name | ViewGoodreadsBookRating |
 | --- | --- |
-| Covers User Stories | US 10.04.01 |
+| Covers User Stories | US 10.04.01<br> US 10.05.01 |
 | Participating Actors | Borrower |
 | Goal | View Goodreads ratings and reviews of a book |
 | Trigger | Borrower opens the details page of a book |
@@ -419,4 +419,16 @@ Document the user stories provided using the use case table format described in 
 | Postcondition | Borrower sees Goodreads ratings and reviews of the selected book |
 | Basic Flow | 1. Borrower searches for a book<br> 2. System displays books matching search criteria<br> 3. Borrower selects a book to view details<br> 4. System accesses Goodreads API to retrieve rating and review data for the selected book<br> 5. System displays details for the book, including ratings and reviews from Goodreads |
 | Exceptions |  |
+| Notes |  |
+
+| Use Case Name | AutofillBookDetailsByIsbnScan |
+| --- | --- |
+| Covers User Stories | US 10.06.01 |
+| Participating Actors | Owner |
+| Goal | Automatically populate information relating to the book when adding or editing a book |
+| Trigger | Owner adds or edits information of a book they own |
+| Precondition | Selected book's ISBN is valid<br> Information for the selected book exists |
+| Postcondition | Title, Author, Description, and ISBN fields are populated |
+| Basic Flow | 1. Owner adds a new book or edits a book they own<br> 2. System displays editable fields, and option to fill by scanning ISBN<br> 3. Owner selects option to fill by scanning ISBN<br> 4. System accesses camera API to scan the ISBN<br> 5. Owner prompts system to scan<br> 6. System scans camera image and detects ISBN<br> 7. System reads the scanned ISBN to fill the ISBN field <br> 8. System accesses online APIs to find title, author, description of the book and populate those fields |
+| Exceptions | 6. If there is no detectable ISBN<br> 6.1 System displays an error<br> 8. System is offline and unable to access APIs<br> 8.1 System displays an error message <br> 8.2 System leaves the title, author and description fields blank<br> 8.3.1 System displays prompt for owner to fill in those fields manually OR <br> 8.3.2 System notifies user that data could not be retrieved<br> 8.3.2.1 System leaves a placeholder in the field to be updated automatically when reconnected |
 | Notes |  |
