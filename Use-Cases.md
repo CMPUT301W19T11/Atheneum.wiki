@@ -132,3 +132,100 @@ Document the user stories provided using the use case table format described in 
 | Basic Flow | 1. User chooses to search for username<br> 2. System retrieves user based on search term<br> 3. System displays search result as user profile |
 | Exceptions | 2.1 User does not exist<br> 2.2 System returns dialog indicating username does not exist |
 | Notes |  |
+
+| Use Case Name | SearchForBook |
+| --- | --- |
+| Covers User Stories | US 03.01.01 |
+| Participating Actors | Borrower |
+| Goal | Use keywords to search for available or requested books based on description |
+| Trigger | User enters keywords |
+| Precondition | Book descriptions contain keywords |
+| Postcondition | System displays matching books as list |
+| Basic Flow | 1. User searches for keywords<br> 2. System searches descriptions for keywords<br> 3. System returns matches |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | ShowAvailableAndRequestedBooks |
+| --- | --- |
+| Covers User Stories | US 03.02.01 |
+| Participating Actors | Borrower |
+| Goal | Have search results show available and requested books |
+| Trigger | User searches for books |
+| Precondition | Books exist in database |
+| Postcondition | System displays matching books with description, owner, and status as list |
+| Basic Flow | 1. System looks for books based on user search<br> 2. System gets matches<br> 3. System returns book descriptions, owners, and statuses for matches |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | BorrowerRequestBooks |
+| --- | --- |
+| Covers User Stories | US 04.01.01 |
+| Participating Actors | Borrower |
+| Goal | Request books that are not accepted or borrowed |
+| Trigger | Borrower requests a book |
+| Precondition | Book is not accepted or borrowed |
+| Postcondition | Owner gets request notification |
+| Basic Flow | 1. Request is processed and sent to owner |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | BorrowerViewRequestedBooks |
+| --- | --- |
+| Covers User Stories | US 04.02.01 |
+| Participating Actors | Borrower |
+| Goal | Borrower view requested books with description and owner |
+| Trigger | Borrower chooses to see requested books |
+| Precondition | Borrower has requested books |
+| Postcondition | Requested books displayed in list with details |
+| Basic Flow | 1. System gets borrower's book info<br> 2. System returns requested books with descriptions and owner names |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | NotifyOwnerOfRequest |
+| --- | --- |
+| Covers User Stories | US 04.03.01 |
+| Participating Actors | Owner |
+| Goal | Notify owner of book request by borrower |
+| Trigger | Borrower makes book request |
+| Precondition | Borrower wants book<br> Owner owns book |
+| Postcondition | Owner needs to make decision for request |
+| Basic Flow | 1. Request processed by system<br> 2. Owner sent notification |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | OwnerViewRequestsOnBook |
+| --- | --- |
+| Covers User Stories | US 04.04.01 |
+| Participating Actors | Owner |
+| Goal | Owner views all requests on one book |
+| Trigger | Owner selects book |
+| Precondition | Owner owns book |
+| Postcondition | Owner gets list of requesting borrowers |
+| Basic Flow | 1. System gets book info<br> 2. System returns book info as list of borrowers who made requests |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | OwnerAcceptRequest |
+| --- | --- |
+| Covers User Stories | US 05.01.01 |
+| Participating Actors | Owner |
+| Goal | Owner decides to accept a book request from borrower |
+| Trigger | Owner accept request |
+| Precondition | Owner owns book<br> Borrower wants book and made request |
+| Postcondition | Borrower gets book |
+| Basic Flow | 1. System processes request acceptance<br> 2. Book status changes to accepted<br> 3. Borrower notified of change |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | OwnerDeclineRequest |
+| --- | --- |
+| Covers User Stories | US 05.02.01 |
+| Participating Actors | Owner |
+| Goal | Owner decides to decline a book request from borrower |
+| Trigger | Owner declines book request |
+| Precondition | Owner owns book<br> Borrower wants book and made request |
+| Postcondition | Book becomes available |
+| Basic Flow | 1. System processes request decline<br> 2. Book status changes to available |
+| Exceptions |  |
+| Notes |  |
+
