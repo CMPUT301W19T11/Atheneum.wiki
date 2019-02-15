@@ -52,6 +52,10 @@ Someone interacting with the app<br>
 A user must be logged in to access app's functionality<br>
 A user can both both a borrower or owner, but take on different roles based on what actions they are trying to take
 
+### "Wow" Factor
+An additional, self-directed goal beyond the instructor provided requirements for this app<br> 
+For this app, this includes ratings for users and rating and reviews of books from Goodreads
+
 ***
 
 ## Sources
