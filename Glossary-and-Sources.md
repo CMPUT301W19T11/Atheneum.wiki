@@ -1,15 +1,17 @@
 ## Glossary:  
-### Book
-A written work consisting of pages with words on them  
-### Owner 
-Person to whom a book belongs  
-### Borrower
-Person who temporarily uses a book that belongs to an owner  
+### Activity
+A distinct screen within the app, with its own self contained processes and user interaction
 ### API
 "Application Programming Interface"
 <br>A method of communicating with and accessing external services and sites on the Internet
-### Activity
-A distinct screen within the app, with its own self contained processes and user interaction
+### Book
+A written work consisting of pages with words on them  
+
+### Borrower
+Person who temporarily uses a book that belongs to an owner  
+### Owner 
+Person to whom a book belongs  
+
 ### ISBN
 "International Standard Book Number"
 A unique identifier for a book
