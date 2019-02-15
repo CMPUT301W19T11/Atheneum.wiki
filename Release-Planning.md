@@ -1,5 +1,8 @@
 # Release Plan
 
+## Format: 
+US *\<User Story Number\>* ***[Story Points]***
+
 ## Part 4:
 ### Books:
 * US 01.01.01 ***[3]***
