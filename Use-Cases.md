@@ -85,3 +85,50 @@ Document the user stories provided using the use case table format described in 
 | Exceptions |  |
 | Notes |  |
 
+| Use Case Name | OwnerDeleteBook |
+| --- | --- |
+| Covers User Stories | US 01.07.01 |
+| Participating Actors | Owner |
+| Goal | Owner delete a book from owned book list |
+| Trigger | Owner chooses to delete book |
+| Precondition | Owner is browsing owned books<br> Book exists |
+| Postcondition | Book is not listed in owner's books |
+| Basic Flow | 1. System removes book from owner's book list<br> 2. System stops displaying the book in owner's book list |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | ProfileWithUniqueUsernameAndContactInfo |
+| --- | --- |
+| Covers User Stories | US 02.01.01 |
+| Participating Actors | Owner, Borrower |
+| Goal | Show profile with unique username and contact info for owners and borrowers |
+| Trigger | User selects personal user profile |
+| Precondition | User exists in database<br> User has username and contact information |
+| Postcondition | System displays username and contact information for user |
+| Basic Flow | 1. System retrieves user information<br> 2. System displays user profile page |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | EditContactInfo |
+| --- | --- |
+| Covers User Stories | US 02.02.01 |
+| Participating Actors | Owner, Borrower |
+| Goal | User edits contact information for profile |
+| Trigger | User selects personal profile page |
+| Precondition | User exists in database |
+| Postcondition | System displays updated user info |
+| Basic Flow | 1. User chooses edit option<br> 2. User makes changes to profile<br> 3. User confirms changes<br> 4. System updates changes |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | RetrieveAndShowAUser |
+| --- | --- |
+| Covers User Stories | US 02.03.01 |
+| Participating Actors | Owner, Borrower |
+| Goal | Retrieve and show a presented username |
+| Trigger | User enters a username to look for |
+| Precondition | User knows username to search for |
+| Postcondition | Profile of presented username is shown |
+| Basic Flow | 1. User chooses to search for username<br> 2. System retrieves user based on search term<br> 3. System displays search result as user profile |
+| Exceptions | 2.1 User does not exist<br> 2.2 System returns dialog indicating username does not exist |
+| Notes |  |
