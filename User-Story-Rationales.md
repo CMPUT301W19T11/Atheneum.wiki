@@ -61,41 +61,41 @@ _US 05.03.01_
 Rationale - So that borrowers know when they can go make the book exchange. 
  
 _US 05.04.01_    
-As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so that I know which books are available for pickup and their (and their owner) details. 
+Rationale - So that borrowers know which books are available for pickup and their (and their owner) details. 
  
 ### Borrowing  
 _US 06.01.01_    
-As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed so that I can update the app status to indicate it’s been borrowed. 
+Rationale - So that owners can update the app status to indicate which books have been borrowed. 
  
 _US 06.02.01_    
-As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it so that I can update status in the app to confirm I have it. 
+Rationale - So that borrowers can update statuses in the app to confirm they have the book. 
  
 _US 06.03.01_    
-As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I know which books I’ve borrowed and information about them. 
+Rationale - So that borrowers know which books they’ve borrowed and information about them. 
  
 ### Returning  
 _US 07.01.01_    
-As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available so that I can conveniently update the app of the return. 
+Rationale - So that borrowers can conveniently update the status of the books when they return them. 
  
 _US 07.02.01_   
-As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so that I can easily update the app data to allow borrowers to borrow it again. 
+Rationale - So that owners can easily update the book status to available to allow borrowers to borrow it again. 
  
 ### Photographs  
 US 08.01.01      
-As an owner, I want to optionally attach a photograph to a book of mine so that borrowers can see what the book looks like. 
+Rationale - So that owners can add an image for their books for people to see.
  
 _US 08.02.01_   
-As an owner, I want to delete any attached photograph for a book of mine so that I can remove an unwanted, attached photo.
+Rationale - So that owners can remove an unwanted, attached photo.
  
 _US 08.03.01_   
-As an owner or borrower, I want to view any attached photograph for a book so that I can see what it looks like. 
+Rationale - So that all users can see what the books look like. 
  
 ### Location  
 _US 09.01.01_   
-As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book so that I can tell the borrower where to meet me to pick up the book. 
+Rationale - So that owners can tell the borrower where to meet to pick up the book. 
  
 _US 09.02.01_   
-As a borrower, I want to view the geo location of where to receive a book I will be borrowing so that I know where to pick it up from the owner. 
+Rationale - So that borrowers know where to pick books up from the owner. 
  
 ### "WoW Factor"  
 _US 10.01.01_    
