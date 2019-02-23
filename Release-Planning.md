@@ -11,9 +11,9 @@ US *\<User Story Number\>* ***[Story Points]*** - Due Date (Days for Integration
 * US 01.06.01 ***[2]*** - March 4 (1) (1)
 * US 01.07.01 ***[2]*** - March 4 (2) (1)
 ### User profile:
-* US 02.01.01 ***[5]*** - March 4 (4) (1)
-* US 02.02.01 ***[2]*** - March 4 (4) (1)
-* US 02.03.01 ***[2]*** - March 4 (4) (1)
+* US 02.01.01 ***[5]*** - March 4 (5) (3)
+* US 02.02.01 ***[2]*** - March 4 (2) (1)
+* US 02.03.01 ***[2]*** - March 4 (1) (1)
 ### Requesting:
 * US 04.01.01 ***[8]*** - March 4 (4) (1)
 * US 04.02.01 ***[3]*** - March 4 (4) (1)
