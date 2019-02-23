@@ -1,9 +1,6 @@
 ## Glossary:  
 ### Activity
 A distinct screen within the app, with its own self contained processes and user interaction
-### API
-"Application Programming Interface"
-<br>A method of communicating with and accessing external services and sites on the Internet
 
 ### Auto-fill
 Having information(text, numeric, or other) automatically inserted into an editable field based on external data
