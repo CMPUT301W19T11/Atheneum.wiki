@@ -5,11 +5,11 @@ US *\<User Story Number\>* ***[Story Points]*** - Due Date (Days for Integration
 
 ## Part 4:
 ### Books:
-* US 01.01.01 ***[3]*** - March 4 (4) (1)
-* US 01.03.01 ***[1]*** - March 4 (4) (1)
-* US 01.04.01 ***[5]*** - March 4 (4) (1)
-* US 01.06.01 ***[2]*** - March 4 (4) (1)
-* US 01.07.01 ***[2]*** - March 4 (4) (1)
+* US 01.01.01 ***[3]*** - March 4 (4) (2)
+* US 01.03.01 ***[1]*** - March 4 (1) (1)
+* US 01.04.01 ***[5]*** - March 4 (3) (2)
+* US 01.06.01 ***[2]*** - March 4 (1) (1)
+* US 01.07.01 ***[2]*** - March 4 (2) (1)
 ### User profile:
 * US 02.01.01 ***[5]*** - March 4 (4) (1)
 * US 02.02.01 ***[2]*** - March 4 (4) (1)
