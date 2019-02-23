@@ -1,16 +1,15 @@
 ## Glossary:  
 ### Activity
-A distinct screen within the app, with its own self contained processes and user interaction
+A screen in the app, the user can interact with
 
 ### Auto-fill
-Having information(text, numeric, or other) automatically inserted into an editable field based on external data
+Having information (text, numeric, or other) automatically added into a field
 
 ### Atheneum
-This app<br>
-App providing a system to borrow and lend books from and to other users
+This app, which allows people to borrow and lend books from and to other people
 
 ### Barcode 
-A graphical representation of an alphanumeric sequence
+A pattern of lines representing a book
 
 ### Book
 A written work consisting of paper pages with words on them  
