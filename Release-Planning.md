@@ -20,7 +20,7 @@ US *\<User Story Number\>* ***[Story Points]*** - Due Date (Days for Integration
 * US 04.03.01 ***[8]*** - March 11 (4) (1)
 * US 04.04.01 ***[3]*** - March 11 (2) (1)
 ### Accepting:
-* US 05.01.01 ***[3]*** - March 11 (2) (1)
+* US 05.01.01 ***[3]*** - March 4 (2) (1)
 * US 05.02.01 ***[2]*** - March 11 (2) (1)
 * US 05.03.01 ***[8]*** - March 11 (4) (1)
 * US 05.04.01 ***[5]*** - March 11 (4) (2)
