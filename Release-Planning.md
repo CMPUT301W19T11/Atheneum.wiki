@@ -1,11 +1,11 @@
 # Release Plan
 
 ## Format: 
-US *\<User Story Number\>* ***[Story Points]***
+US *\<User Story Number\>* ***[Story Points]*** - Due Date
 
 ## Part 4:
 ### Books:
-* US 01.01.01 ***[3]***
+* US 01.01.01 ***[3]*** - March 2
 * US 01.03.01 ***[1]***
 * US 01.04.01 ***[5]***
 * US 01.06.01 ***[2]***
