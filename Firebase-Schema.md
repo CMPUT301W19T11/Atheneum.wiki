@@ -27,7 +27,7 @@ Our current database schema is as follows(_italics_ indicates descriptions) :
             * [bookID1]
                 * bookID _(a String bookID)_
                 * rStatus _(a request status)_
-                * requester _(contains a user object, see the users table below)_
+                * requester _(contains the userID)_
             * [bookID2]
             * ...
         * [userID2]
@@ -48,36 +48,14 @@ Our current database schema is as follows(_italics_ indicates descriptions) :
             * userName : _String, contains email for our purposes_
         * [userID2]
         * ...
-
+    * bookRequests
+        * [bookID]
+            * userID
+            * userID
+        * _contains all the users making requests on a book_
 ## Proposed changes
 
-1. Remove User object from requestsCollection and replace with a UserID. This is so that the User object doesn't have to be updated in the users node and the requestsCollection node.
-
-Proposed Change:
-* requestcollection
-    * [userID1]
-        * [bookID1]
-            * bookID _(a String bookID)_
-            * rStatus _(a request status)_
-            * requesterID _(StringID corresponding to an owner requesting the book)_
-        * [bookID2]
-        * ...
-    * [userID2]
-    * _contains all books the user makes a request on_
-    * ...
-
-
-2. Add a BookRequests table to store all requests made on a particular bookID. This is to make it easier to search for the requests on a particular owner's books (by referencing the ownerColleciton table for the bookIDs of the owner) or just on a book in particular.
-
-Proposed Change:
-* bookRequests
-    * [bookID]
-        * userID
-        * userID
-    * _contains all the users making requests on a book_
-
-Overall, to improve the structure of the data and make it easier to work with, we plan on removing any instances of entire objects held within another object as much as possible. That is, anywhere beside the table holding all of a certain object should only reference said object by its ID.
-
 ## Changelog
-The following is the changelog since the creation of this page: <br>
-_N/A_
+The following is the changelog since the creation of this page: <br><br>
+Replace User object with UserID in requestCollection <br>
+Make bookRequests field that stores all requests made for a particular book.
