@@ -79,5 +79,5 @@ Proposed Change:
 Overall, to improve the structure of the data and make it easier to work with, we plan on removing any instances of entire objects held within another object as much as possible. That is, anywhere beside the table holding all of a certain object should only reference said object by its ID.
 
 ## Changelog
-The following is the changelog since the creation of this page:
+The following is the changelog since the creation of this page: <br>
 _N/A_
