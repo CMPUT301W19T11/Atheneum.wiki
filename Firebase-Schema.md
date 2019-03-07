@@ -47,7 +47,8 @@ Our current database schema is as follows(_italics_ indicates descriptions) :
             * userName : _String, contains email for our purposes_
         * [userID2]
         * ...
-<br>
+
 ## Proposed changes
+
 To improve the structure of the data and make it easier to work with, we plan on implementing the following changes:
 * Remove any instances of entire objects held within another object as much as possible. That is, anywhere beside the table holding all of a certain object should only reference said object by its ID.
