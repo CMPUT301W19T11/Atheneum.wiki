@@ -17,7 +17,7 @@ Used Gson for serialization/de-serialization of data in our app.
 [License](https://github.com/google/gson/blob/master/LICENSE) 
 
 ***
-### JUnit
+### JUnit 4
 
 Used for writing and running unittests.
 
