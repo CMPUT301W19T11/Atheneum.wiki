@@ -32,6 +32,7 @@ Our current database schema is as follows(_italics_ indicates descriptions) :
             * ...
         * [userID2]
         * ...
+        * _contains all books the user makes a request on
     * userDeviceTokens _: stores a table mapping a user ID to a device token for sending notifications_
         * [userID1] : [deviceToken1]
         * [userID2] : [deviceToken2]
@@ -50,5 +51,29 @@ Our current database schema is as follows(_italics_ indicates descriptions) :
 
 ## Proposed changes
 
-To improve the structure of the data and make it easier to work with, we plan on implementing the following changes:
-* Remove any instances of entire objects held within another object as much as possible. That is, anywhere beside the table holding all of a certain object should only reference said object by its ID.
+1. Remove User object from requestsCollection and replace with a UserID. This is so that the User object doesn't have to be updated in the users node and the requestsCollection node.
+
+Proposed Change:
+* requestcollection
+    * [userID1]
+        * [bookID1]
+            * bookID _(a String bookID)_
+            * rStatus _(a request status)_
+            * requesterID _(StringID corresponding to an owner requesting the book)_
+        * [bookID2]
+        * ...
+    * [userID2]
+    * _contains all books the user makes a request on_
+    * ...
+
+
+2. Add a BookRequests table to store all requests made on a particular bookID. This is to make it easier to search for the requests on a particular owner's books (by referencing the ownerColleciton table for the bookIDs of the owner) or just on a book in particular.
+
+Proposed Change:
+* bookRequests
+    * [bookID]
+        * userID
+        * userID
+    * _contains all the users making requests on a book_
+
+Overall, to improve the structure of the data and make it easier to work with, we plan on removing any instances of entire objects held within another object as much as possible. That is, anywhere beside the table holding all of a certain object should only reference said object by its ID.
