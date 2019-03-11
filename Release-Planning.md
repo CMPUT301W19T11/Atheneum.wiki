@@ -5,29 +5,30 @@ US *\<User Story Number\>* ***[Story Points]*** - Due Date (Days for Integration
 
 ## Part 4:
 ### Books:
-* US 01.01.01 ***[3]*** - March 4 (4) (2)
-* US 01.03.01 ***[1]*** - March 4 (1) (1)
-* US 01.04.01 ***[5]*** - March 4 (3) (2)
-* US 01.06.01 ***[2]*** - March 4 (1) (1)
-* US 01.07.01 ***[2]*** - March 4 (2) (1)
+* US 01.01.01 ***[3]*** - March 4 (4) (2) - **COMPLETED**
+* US 01.03.01 ***[1]*** - March 4 (1) (1) - **COMPLETED**
+* US 01.04.01 ***[5]*** - March 4 (3) (2) - **COMPLETED**
+* US 01.06.01 ***[2]*** - March 4 (1) (1) - **COMPLETED**
+* US 01.07.01 ***[2]*** - March 4 (2) (1) - **COMPLETED**
 ### User profile:
-* US 02.01.01 ***[5]*** - March 4 (5) (3)
-* US 02.02.01 ***[2]*** - March 4 (2) (1)
-* US 02.03.01 ***[2]*** - March 11 (1) (1)
+* US 02.01.01 ***[5]*** - March 4 (5) (3) - **COMPLETED**
+* US 02.02.01 ***[2]*** - March 4 (2) (1) - **COMPLETED**
+* US 02.03.01 ***[2]*** - March 11 (1) (1) - ***Mostly complete***
 ### Requesting:
-* US 04.01.01 ***[8]*** - March 11 (3) (2)
-* US 04.02.01 ***[3]*** - March 11 (2) (1)
-* US 04.03.01 ***[8]*** - March 11 (4) (1)
-* US 04.04.01 ***[3]*** - March 11 (2) (1)
-### Accepting:
-* US 05.01.01 ***[3]*** - March 4 (2) (1)
-* US 05.02.01 ***[2]*** - March 11 (2) (1)
-* US 05.03.01 ***[8]*** - March 11 (4) (1)
-* US 05.04.01 ***[5]*** - March 11 (4) (2)
+* US 04.01.01 ***[8]*** - March 11 (3) (2) - **COMPLETED**
+* US 04.02.01 ***[3]*** - March 11 (2) (1) - **COMPLETED**
+* US 04.03.01 ***[8]*** - March 11 (4) (1) - **COMPLETED**
+* US 04.04.01 ***[3]*** - March 11 (2) (1) - **COMPLETED**
 
 ## Part 5:
+### Accepting:
+* US 05.01.01 ***[3]*** - March 25 (2) (1)
+* US 05.02.01 ***[2]*** - March 25 (2) (1)
+* US 05.03.01 ***[8]*** - March 25 (4) (1)
+* US 05.04.01 ***[5]*** - March 25 (4) (2)
+
 ### Books:
-* US 01.02.01 ***[5]*** - March 25 (4) (1)
+* US 01.02.01 ***[5]*** - March 25 (4) (1) - **COMPLETED IN PART 4**
 * US 01.05.01 ***[3]*** - March 25 (4) (1)
 
 ### Borrowing:
