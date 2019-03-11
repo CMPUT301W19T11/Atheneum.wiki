@@ -1,4 +1,4 @@
-The design of the project is based around MVC(Model View Controller) architecture. 
+The design of the project is based around MVVM(Model View Viewmodel) architecture. 
 
 <<get/set>> is used as a prototype to indicate the inclusion of public getter and setter methods for an attribute. 
 
