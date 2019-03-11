@@ -19,7 +19,7 @@ Used Gson for serialization/de-serialization of data in our app.
 ***
 ### JUnit 4
 
-Used for writing and running unittests.
+Used for writing and running unit tests.
 
 [Source Code](https://github.com/junit-team/junit4)
 
@@ -40,3 +40,9 @@ Used in unit tests.
 [Source Code](https://github.com/mockito/mockito)
 
 [License](https://github.com/mockito/mockito/blob/release/2.x/LICENSE)
+***
+### Android Mobile Vision API
+Used for scanning barcodes for ISBN.
+
+[Source Code](https://github.com/googlesamples/android-vision)
+[License](https://github.com/googlesamples/android-vision/blob/master/LICENSE)
