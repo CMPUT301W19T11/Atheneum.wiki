@@ -26,15 +26,18 @@ US *\<User Story Number\>* ***[Story Points]*** - Due Date (Days for Integration
 * US 04.03.01 ***[8]*** - March 11 (4) (1) - **COMPLETED**
 * US 04.04.01 ***[3]*** - March 11 (2) (1) - **COMPLETED**
 
+### Wow Factor:
+* US 10.06.01 ***[3]*** - April 1 (4) (1) - **COMPLETED**
+
 ## Part 5:
 ### Accepting:
 * US 05.01.01 ***[3]*** - March 25 (2) (1)
 * US 05.02.01 ***[2]*** - March 25 (2) (1)
-* US 05.03.01 ***[8]*** - March 25 (4) (1)
+* US 05.03.01 ***[4]*** - March 25 (3) (1)
 * US 05.04.01 ***[5]*** - March 25 (4) (2)
 
 ### Books:
-* US 01.05.01 ***[3]*** - March 25 (4) (1) - ***Partly completed in Part 4***
+* US 01.05.01 ***[3]*** - March 25 (2) (1) - ***Partly completed in Part 4***
 
 ### Borrowing:
 * US 06.01.01 ***[3]*** - March 25 (3) (2)
@@ -55,7 +58,6 @@ US *\<User Story Number\>* ***[Story Points]*** - Due Date (Days for Integration
 ### Wow Factor:
 * US 10.01.01 ***[2]*** - April 1 (3) (1)
 * US 10.02.01 ***[5]*** - April 1 (4) (2)
-* US 10.03.01 ***[2]*** - April 1 (5) (2)
-* US 10.04.01 ***[3]*** - April 1 (4) (1)
+* US 10.03.01 ***[2]*** - April 1 (3) (2)
+* US 10.04.01 ***[3]*** - April 1 (3) (1)
 * US 10.05.01 ***[5]*** - April 1 (3) (2)
-* US 10.06.01 ***[3]*** - April 1 (4) (1)
