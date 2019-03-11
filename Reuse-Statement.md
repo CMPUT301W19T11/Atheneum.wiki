@@ -45,4 +45,5 @@ Used in unit tests.
 Used for scanning barcodes for ISBN.
 
 [Source Code](https://github.com/googlesamples/android-vision)
+
 [License](https://github.com/googlesamples/android-vision/blob/master/LICENSE)
