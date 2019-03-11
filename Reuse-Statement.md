@@ -32,3 +32,11 @@ Used for creating UI tests.
 [Source Code](https://android.googlesource.com/platform/frameworks/testing/+/android-support-test/espresso/core/src/main/java/android/support/test/espresso)
 
 [License](https://android.googlesource.com/platform/frameworks/testing/+/android-support-test/espresso/core/src/main/java/android/support/test/espresso/Espresso.java)
+***
+### Mockito
+
+Used in unit tests.
+
+[Source Code](https://github.com/mockito/mockito)
+
+[License](https://github.com/mockito/mockito/blob/release/2.x/LICENSE)
