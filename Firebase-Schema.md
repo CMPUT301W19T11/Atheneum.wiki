@@ -22,7 +22,7 @@ Our current database schema is as follows(_italics_ indicates descriptions) :
         * [userID2]
         * ...
         * _ownerCollection contains userIDs as keys, and each one of those contains a list of bookIDs. To ensure that we do not need to pull down an entire data structure to update, then push again, we keep the bookIDs as keys all mapping to a value of true. As such we can retrieve the whole list with the child keys of a given user ID, and push new books to this list without needing to pull any information from it first._
-    * requestcollection
+    * requestCollection
         * [userID1]
             * [bookID1]
                 * bookID _(a String bookID)_
@@ -32,11 +32,18 @@ Our current database schema is as follows(_italics_ indicates descriptions) :
             * ...
         * [userID2]
         * ...
-        * _contains all books the user makes a request on
-    * userDeviceTokens _: stores a table mapping a user ID to a device token for sending notifications_
-        * [userID1] : [deviceToken1]
-        * [userID2] : [deviceToken2]
-        * ...
+        * _contains all books the user makes a request on_
+    * notifications _: stores a table of notification objects to user ID_
+        * [userID1]
+            * [notificationID1]
+                * bookID : _String representation of bookID_
+                * message : _String representation of the message_
+                * notificationID : _String representation of notificationID_
+                * notificationReceiverID : _String representation of notificationReceiverID_
+                * ownerID : _String representation of ownerID_
+                * rNotificationType : _String representation of notification type enum_
+                * requesterID : _String representation of requesterID_
+        * _contains all users and their notifications_
     * users _: table of User objects_
         * [userID1]
             * borrowerRate : _borrower rating; double data type_
@@ -58,4 +65,6 @@ Our current database schema is as follows(_italics_ indicates descriptions) :
 ## Changelog
 The following is the changelog since the creation of this page: <br><br>
 Replace User object with UserID in requestCollection <br>
-Make bookRequests field that stores all requests made for a particular book.
+Make bookRequests field that stores all requests made for a particular book. <br>
+Remove userDeviceToken field that stores all FCM registration tokens of user's device <br>
+Make notifications field that stores all users' notifications
