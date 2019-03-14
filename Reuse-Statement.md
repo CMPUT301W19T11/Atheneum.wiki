@@ -47,3 +47,10 @@ Used for scanning barcodes for ISBN.
 [Source Code](https://github.com/googlesamples/android-vision)
 
 [License](https://github.com/googlesamples/android-vision/blob/master/LICENSE)
+***
+### Material Design
+Used for icons
+
+[Source](https://material.io/tools/icons/?style=baseline)
+
+[License](https://github.com/google/material-design-icons/blob/master/LICENSE)
