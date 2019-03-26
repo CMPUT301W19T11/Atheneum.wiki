@@ -54,3 +54,10 @@ Used for icons
 [Source](https://material.io/tools/icons/?style=baseline)
 
 [License](https://github.com/google/material-design-icons/blob/master/LICENSE)
+***
+### Glide
+Used for displaying images in the app in an efficient and easy to use way. 
+
+[Source](https://github.com/bumptech/glide)
+
+[License](https://github.com/bumptech/glide/blob/master/LICENSE)
