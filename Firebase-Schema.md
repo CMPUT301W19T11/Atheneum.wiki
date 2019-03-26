@@ -14,6 +14,13 @@ Our current database schema is as follows(_italics_ indicates descriptions) :
         * [bookID2]
         * ...
         * _Each of these can be directly converted into a book object_
+    * bookPhotos
+        * [bookID1]
+            * [photoID1]
+                * photoID _(String ID corresponding to a photo)_
+                * encodedString _(Base64 encoding of the photo)_
+                * ...
+            * _Each photo can be converted directly into a photo object_
     * ownerCollection
         * [userID1]
             * [bookID1] : true
@@ -64,7 +71,8 @@ Our current database schema is as follows(_italics_ indicates descriptions) :
 
 ## Changelog
 The following is the changelog since the creation of this page: <br><br>
-Replace User object with UserID in requestCollection <br>
-Make bookRequests field that stores all requests made for a particular book. <br>
-Remove userDeviceToken field that stores all FCM registration tokens of user's device <br>
-Make notifications field that stores all users' notifications
+1. Replace User object with UserID in requestCollection <br>
+2. Make bookRequests field that stores all requests made for a particular book. <br>
+3. Remove userDeviceToken field that stores all FCM registration tokens of user's device <br>
+4. Make notifications field that stores all users' notifications
+5. Remove photos field from individual book and move photos for books into the bookPhotos table.
