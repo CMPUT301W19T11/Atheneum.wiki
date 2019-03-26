@@ -1,5 +1,5 @@
 ## Current Schema
-Our current database schema is as follows(_italics_ indicates descriptions) : 
+Our current database schema is as follows (_italics_ indicates descriptions) : 
 * Root(Atheneum App) 
     * books _: table of Book objects_
         * [bookID1] 
