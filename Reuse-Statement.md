@@ -61,3 +61,10 @@ Used for displaying images in the app in an efficient and easy to use way.
 [Source](https://github.com/bumptech/glide)
 
 [License](https://github.com/bumptech/glide/blob/master/LICENSE)
+***
+### Android Maps Utility for Google Maps API
+Used for displaying maps using Google Maps API
+
+[Source](https://github.com/googlemaps/android-maps-utils)
+
+[License](https://github.com/googlemaps/android-maps-utils/blob/master/LICENSE)
