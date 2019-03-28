@@ -68,3 +68,8 @@ Used for displaying maps using Google Maps API
 [Source](https://github.com/googlemaps/android-maps-utils)
 
 [License](https://github.com/googlemaps/android-maps-utils/blob/master/LICENSE)
+***
+### Goodreads API 
+Used for retrieving ratings and reviews on books
+
+[Terms of Use](https://www.goodreads.com/api/terms)
