@@ -56,8 +56,8 @@ US *\<User Story Number\>* ***[Story Points]*** - Due Date (Days for Integration
 * US 09.01.01 ***[5]*** - April 1 (3) (2)
 * US 09.02.01 ***[5]*** - April 1 (4) (2)
 ### Wow Factor:
-* US 10.01.01 ***[2]*** - April 1 (3) (1)
-* US 10.02.01 ***[5]*** - April 1 (4) (2)
-* US 10.03.01 ***[2]*** - April 1 (3) (2)
-* US 10.04.01 ***[3]*** - April 1 (3) (1)
-* US 10.05.01 ***[5]*** - April 1 (3) (2)
+* US 10.01.01 ***[2]*** - April 1 (3) (1) - ***Future***
+* US 10.02.01 ***[5]*** - April 1 (4) (2) - ***Future***
+* US 10.03.01 ***[2]*** - April 1 (3) (2) - ***Future***
+* US 10.04.01 ***[3]*** - April 1 (3) (1) - **COMPLETED**
+* US 10.05.01 ***[5]*** - April 1 (3) (2) - **COMPLETED**
