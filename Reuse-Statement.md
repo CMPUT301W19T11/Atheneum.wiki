@@ -73,3 +73,10 @@ Used for displaying maps using Google Maps API
 Used for retrieving ratings and reviews on books
 
 [Terms of Use](https://www.goodreads.com/api/terms)
+***
+### Google Places API for Android
+Used for PlaceCompleteAdapter for auto-completion of places when searching on Google Map
+
+[Source](https://github.com/googlesamples/android-play-places)
+
+[License](https://github.com/googlesamples/android-play-places/blob/master/LICENSE)
