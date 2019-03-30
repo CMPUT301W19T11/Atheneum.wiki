@@ -67,6 +67,16 @@ Our current database schema is as follows (_italics_ indicates descriptions) :
             * userID
             * userID
         * _contains all the users making requests on a book_
+    * transactions
+        * [bookID]
+            * bScan
+            * borrower
+            * [location]
+                * lat
+                * lon
+            * oScan
+            * owner
+
 ## Proposed changes
 
 ## Changelog
@@ -76,3 +86,4 @@ The following is the changelog since the creation of this page: <br><br>
 3. Remove userDeviceToken field that stores all FCM registration tokens of user's device <br>
 4. Make notifications field that stores all users' notifications
 5. Remove photos field from individual book and move photos for books into the bookPhotos table.
+6. Add transactions and locations
