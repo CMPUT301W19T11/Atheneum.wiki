@@ -58,9 +58,7 @@ Used in unit tests.
 ### Android Mobile Vision API
 Used for scanning barcodes for ISBN.
 
-[Source Code](https://github.com/googlesamples/android-vision)
-
-[License](https://github.com/googlesamples/android-vision/blob/master/LICENSE)
+[License](http://www.apache.org/licenses/LICENSE-2.0)
 ***
 ### Material Design
 Used for icons
