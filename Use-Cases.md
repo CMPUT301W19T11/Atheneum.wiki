@@ -432,3 +432,39 @@ Document the user stories provided using the use case table format described in 
 | Basic Flow | 1. Owner adds a new book or edits a book they own<br> 2. System displays editable fields, and option to fill by scanning ISBN<br> 3. Owner selects option to fill by scanning ISBN<br> 4. System accesses camera API to scan the ISBN<br> 5. Owner prompts system to scan<br> 6. System scans camera image and detects ISBN<br> 7. System reads the scanned ISBN to fill the ISBN field <br> 8. System accesses online APIs to find title, author, description of the book and populate those fields |
 | Exceptions | 6. If there is no detectable ISBN<br> 6.1 System displays an error<br> 8. System is offline and unable to access APIs<br> 8.1 System displays an error message <br> 8.2 System leaves the title, author and description fields blank<br> 8.3.1 System displays prompt for owner to fill in those fields manually OR <br> 8.3.2 System notifies user that data could not be retrieved<br> 8.3.2.1 System leaves a placeholder in the field to be updated automatically when reconnected |
 | Notes |  |
+
+| Use Case Name | ResetForgottenPassword |
+| --- | --- |
+| Covers User Stories | US 10.07.01 |
+| Participating Actors | User |
+| Goal | Reset a user's password to a new one |
+| Trigger | User forgets their password and decides to reset it |
+| Precondition | User's account already exists |
+| Postcondition | User's password has changed to their newly set one |
+| Basic Flow | 1. User decides to reset password at login<br> 2. System sends an email to the provided login email<br> 3. User receives email<br> 4. User clicks reset link in email<br> 5. User fills out new password details<br> 7. System updates password to new password |
+| Exceptions |  |
+| Notes |  |
+
+| Use Case Name | ShowBookRecommendationsUponReturn |
+| --- | --- |
+| Covers User Stories | US 10.08.01 |
+| Participating Actors | Borrower |
+| Goal | Show books borrowed by other users who also borrowed the book(ISBN) just returned |
+| Trigger | Borrower scans book to return |
+| Precondition | Borrower has already borrowed the book and currently has it, other users have previously borrowed the same book |
+| Postcondition | Borrower sees other books borrowed by users who also borrowed the recently returned book |
+| Basic Flow | 1. Borrower scans book to indicate return<br> 2. System updates the book status<br> 3. System shows borrower a list of books  |
+| Exceptions | 3. If no other users have borrowed the returned book, show nothing or a message informing them of such |
+| Notes |  |
+
+| Use Case Name | ShowBookRecommendationsInApp |
+| --- | --- |
+| Covers User Stories | US 10.08.01 |
+| Participating Actors | Borrower |
+| Goal | Show popular books borrowed by other users |
+| Trigger | Borrower wants to see recommendations |
+| Precondition | Other users have borrowed any books at all |
+| Postcondition | Borrower sees list of popular books they have not already borrowed |
+| Basic Flow | 1. Borrower decides to see popular books <br> 2. System finds list of popular books<br> 3. System shows borrower a list of popular books without the books they have already borrowed |
+| Exceptions | 3. If no other users have borrowed any books, show nothing |
+| Notes |  |
