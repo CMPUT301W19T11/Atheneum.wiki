@@ -1,3 +1,17 @@
+### Firebase Real-time Database
+
+Used as the database for our app. Provides real-time updates to data and offline persistence.
+
+[Terms of Use](https://firebase.google.com/products/realtime-database/)
+
+***
+### Firebase Authentication
+
+Used as authentication server for our app.
+
+[Terms of Use](https://cloud.google.com/terms/)
+
+***
 ### Firebase UI
 
 Firebase UI was used to build the authentication page. In addition, they provide RecyclerViewAdapters that
