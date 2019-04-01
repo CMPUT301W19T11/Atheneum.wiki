@@ -118,3 +118,6 @@ As an owner, I want to autofill the information of the book such as the title, a
 
 _US 10.07.01_   
 As an user, I want to reset my password if I forget it so that I can regain access to my account.
+
+_US 10.08.01_   
+As an borrower, I want to see recommendations for other books I might be interested in so that I can request to borrow them.
