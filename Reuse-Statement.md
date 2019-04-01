@@ -92,3 +92,8 @@ Used for PlaceCompleteAdapter for auto-completion of places when searching on Go
 [Source](https://github.com/googlesamples/android-play-places)
 
 [License](https://github.com/googlesamples/android-play-places/blob/master/LICENSE)
+***
+### Google Maps
+Used to display geo locations on Google Map
+
+[Terms of Use](https://cloud.google.com/maps-platform/terms/)
