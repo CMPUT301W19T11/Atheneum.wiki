@@ -2,7 +2,7 @@
 
 Used as the database for our app. Provides real-time updates to data and offline persistence.
 
-[Terms of Use](https://firebase.google.com/products/realtime-database/)
+[Terms of Use](https://firebase.google.com/terms/)
 
 ***
 ### Firebase Authentication
@@ -58,7 +58,7 @@ Used in unit tests.
 ### Android Mobile Vision API
 Used for scanning barcodes for ISBN.
 
-[License](http://www.apache.org/licenses/LICENSE-2.0)
+[Terms of Use](https://developers.google.com/terms/)
 ***
 ### Material Design
 Used for icons
