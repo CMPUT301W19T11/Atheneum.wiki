@@ -53,7 +53,7 @@ A user can both both a borrower or owner, but take on different roles based on w
 
 ### "Wow" Factor
 An additional, self-directed goal beyond the instructor provided requirements for this app<br> 
-For this app, this includes book recommendations and rating and reviews of books from Goodreads
+For this app, this includes book recommendations, and ratings and reviews of books from Goodreads
 
 ***
 
