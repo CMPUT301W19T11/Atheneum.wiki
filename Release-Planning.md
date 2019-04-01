@@ -61,5 +61,5 @@ US *\<User Story Number\>* ***[Story Points]*** - Due Date (Days for Integration
 * US 10.03.01 ***[2]*** - April 1 (3) (2) - ***Future***
 * US 10.04.01 ***[3]*** - April 1 (3) (1) - **COMPLETED**
 * US 10.05.01 ***[5]*** - April 1 (3) (2) - **COMPLETED**
-* US 10.07.01 ***[3]*** - April 1 (3) (2) - **COMPLETED**
-* US 10.08.01 ***[5]*** - April 1 (3) (2) - **COMPLETED**
+* US 10.07.01 ***[3]*** - April 1 (3) (1) - **COMPLETED**
+* US 10.08.01 ***[5]*** - April 1 (4) (2) - **COMPLETED**
