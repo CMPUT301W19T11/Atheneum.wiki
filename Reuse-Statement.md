@@ -89,9 +89,7 @@ Used for retrieving ratings and reviews on books
 ### Google Places API for Android
 Used for PlaceCompleteAdapter for auto-completion of places when searching on Google Map
 
-[Source](https://github.com/googlesamples/android-play-places)
-
-[License](https://github.com/googlesamples/android-play-places/blob/master/LICENSE)
+[Terms of Use](https://cloud.google.com/maps-platform/terms/?__utma=102347093.1107068646.1551917338.1554151403.1554151403.1&__utmb=102347093.0.10.1554151403&__utmc=102347093&__utmx=-&__utmz=102347093.1554151403.1.1.utmcsr=google%7Cutmccn=(organic)%7Cutmcmd=organic%7Cutmctr=(not%20provided)&__utmv=-&__utmk=129772812&_ga=2.262579274.750687011.1554150176-1107068646.1551917338)
 ***
 ### Google Maps
 Used to display geo locations on Google Map
