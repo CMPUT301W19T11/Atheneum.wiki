@@ -40,21 +40,21 @@ US *\<User Story Number\>* ***[Story Points]*** - Due Date (Days for Integration
 * US 01.05.01 ***[3]*** - March 25 (2) (1) - **COMPLETED**
 
 ### Borrowing:
-* US 06.01.01 ***[3]*** - March 25 (3) (2)
-* US 06.02.01 ***[3]*** - March 25 (3) (2)
-* US 06.03.01 ***[2]*** - March 25 (4) (1)
+* US 06.01.01 ***[3]*** - March 25 (3) (2) - **COMPLETED**
+* US 06.02.01 ***[3]*** - March 25 (3) (2) - **COMPLETED**
+* US 06.03.01 ***[2]*** - March 25 (4) (1) - **COMPLETED**
 
 ### Returning:
-* US 07.01.01 ***[2]*** - March 25 (4) (2)
-* US 07.02.01 ***[2]*** - March 25 (4) (1)
+* US 07.01.01 ***[2]*** - March 25 (4) (2) - **COMPLETED**
+* US 07.02.01 ***[2]*** - March 25 (4) (1) - **COMPLETED**
 
 ### Photographs:
 * US 08.01.01 ***[8]*** - March 25 (4) (2) - **COMPLETED**
 * US 08.02.01 ***[3]*** - March 25 (3) (1) - **COMPLETED**
 * US 08.03.01 ***[3]*** - March 25 (4) (1) - **COMPLETED**
 ### Location:
-* US 09.01.01 ***[5]*** - April 1 (3) (2)
-* US 09.02.01 ***[5]*** - April 1 (4) (2)
+* US 09.01.01 ***[5]*** - April 1 (3) (2) - **COMPLETED**
+* US 09.02.01 ***[5]*** - April 1 (4) (2) - **COMPLETED**
 ### Wow Factor:
 * US 10.01.01 ***[2]*** - April 1 (3) (1) - ***Future***
 * US 10.02.01 ***[5]*** - April 1 (4) (2) - ***Future***
