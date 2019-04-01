@@ -25,4 +25,4 @@ Image can be downloaded [here](https://github.com/CMPUT301W19T11/Atheneum/blob/m
 ![](https://github.com/CMPUT301W19T11/Atheneum/blob/master/doc/Atheneum_Full_UML.png)
 
 ## Class Diagrams for Model Classes Only
-![](https://github.com/CMPUT301W19T11/Atheneum/blob/master/doc/Antheneum%20Class%20UML.png)
+![](https://github.com/CMPUT301W19T11/Atheneum/blob/master/doc/Atheneum%20Class%20UML.png)
